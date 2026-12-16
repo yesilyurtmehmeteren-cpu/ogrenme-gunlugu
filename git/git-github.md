@@ -6,7 +6,7 @@ Bu kavramlarla üniversite bölümüm sayesinde karşılaştım. Bilgisayar Müh
 
 ## Ne öğrendim?
 
-Git'in dosyalar üzerinde yapılan değişiklikleri takip eden bir sürüm kontrol sistemi olduğunu öğrendim. GitHub ise Git depolarını internet ortamında saklamaya ve paylaşmaya yarayan bir platformdur.Git internet bağlantısı olmadan da kullanılabilir. GitHub sayesinde farklı kişiler aynı proje üzerinde birlikte çalışabilir.
+Git'in dosyalar üzerinde yapılan değişiklikleri takip eden bir sürüm kontrol sistemidir. GitHub ise Git depolarını internet ortamında saklamaya ve paylaşmaya yarayan bir platformdur.Git internet bağlantısı olmadan da kullanılabilir. GitHub sayesinde farklı kişiler aynı proje üzerinde birlikte çalışabilir.
 
 ## Örnek
 
